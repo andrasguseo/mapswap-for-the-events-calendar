@@ -1,0 +1,38 @@
+/* MapSwap for The Events Calendar: placeholder shown until the map is loaded. */
+.mapswap-click-to-load {
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	box-sizing: border-box;
+	max-width: 100%;
+	padding: 1rem;
+	border: 1px solid rgba(0, 0, 0, .1);
+	background: #f2efe9; /* OpenStreetMap land color. */
+	text-align: center;
+}
+
+.mapswap-click-to-load__text {
+	margin: 0 0 .75em;
+	font-size: .875em;
+	line-height: 1.4;
+}
+
+.mapswap-click-to-load__button {
+	cursor: pointer;
+}
+
+.mapswap-click-to-load__error {
+	margin: 0 0 .5em;
+	font-size: .875em;
+}
+
+/* The Events Calendar's map container is a flex box: without a width, the
+   map would shrink to nothing. */
+.mapswap-click-to-load__loaded {
+	width: 100%;
+	max-width: 100%;
+}
+
+.mapswap-click-to-load__loaded:focus {
+	outline: none;
+}
